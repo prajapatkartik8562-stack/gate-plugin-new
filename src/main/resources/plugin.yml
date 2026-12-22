@@ -1,0 +1,12 @@
+name: GatePlugin
+version: '1.0'
+main: com.example.gate.GatePlugin
+api-version: '26.3'
+commands:
+  gate:
+    description: Create and control gates
+    usage: /gate <pos1|pos2|create|open|close|toggle|link|delete> [name]
+    permission: gate.admin
+permissions:
+  gate.admin:
+    default: op
